@@ -31,6 +31,6 @@
 
 ### Projetos & Referências Técnicas
 
-- **[Portfólio Oficial (`micahrock.dev`)](https://micahrock.dev):** Aplicação Next.js/React com espelhamento automatizado via CI/CD e documentação arquitetural.
-- **[Base Multiplataforma](https://github.com/MiqueiasRocha94/Base-Multiplataforma):** Arquitetura base reutilizável em Next.js + Capacitor para entrega unificada Web e Mobile.
-- **Infraestrutura Híbrida & Agente Uriel *(Ecossistema Privado)*:** Servidor de e-mail soberano em Rust (Stalwart Mail Server) tunelado via WireGuard com pipeline de sanitização e triagem inteligente.# profile
+- **[Portfólio Oficial (`micahrock.dev`)](https://github.com/MicahRock-Technologies/portfolio):** Aplicação Next.js/React com espelhamento automatizado via CI/CD e documentação arquitetural.
+- **[Base Multiplataforma](https://github.com/MicahRock-Technologies/Base-Multiplataforma):** Arquitetura base reutilizável em Next.js + Capacitor para entrega unificada Web e Mobile.
+- **Infraestrutura Híbrida & Agente Uriel *(Ecossistema Privado)*:** Servidor de e-mail soberano em Rust (Stalwart Mail Server) tunelado via WireGuard com pipeline de sanitização e triagem inteligente.
